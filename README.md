@@ -310,23 +310,6 @@ your name. If a draft needs a number you have not given, it comes back with
 until the fact got checked. If something here contradicts what Instagram is
 doing when you read it, Instagram is right.
 
-## Bonus: claude-obsidian (second plugin)
-
-`plugins/claude-obsidian/` holds a vendored copy of
-[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
-v3.0.1 (commit `2e54556`, MIT, licence kept in the folder): 15 skills and 3
-agents that turn sources dropped into an Obsidian vault into a linked,
-source-cited Markdown wiki. Assets, tests and editor configs from upstream were
-left out; the runtime (skills, agents, hooks, `scripts/`, `claude_obsidian/`) is
-complete. It needs Python 3 and does nothing until you initialize a vault.
-
-```
-/plugin marketplace add bouquerelyann-png/instagram-agent-skill
-/plugin install claude-obsidian
-```
-
-Then run `/wiki` and follow its setup.
-
 ## Files
 
 ```
