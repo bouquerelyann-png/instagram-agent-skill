@@ -22,6 +22,12 @@ otherwise ask them to paste. Read the whole thing before extracting anything.
 If the source is a video the user owns, ask for the file too. A Reel built on
 their own footage beats one built on their own words read again.
 
+If the source is a video (URL or file) and `/watch` is installed (it ships in
+`skills/watch`), run it on the source instead of asking for a paste. It returns
+a timestamped transcript and frames, so every extract below can carry its
+timecode and the user knows where to cut. Ask it the question you actually
+need, for example "list every claim, number and story with its timestamp".
+
 ## Extract, do not summarise
 
 A summary of a video is not a Reel. Nobody wants the summary. Go through the

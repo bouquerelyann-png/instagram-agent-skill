@@ -31,7 +31,7 @@ Or do it yourself, in Claude Code:
 
 ```bash
 git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
-cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/
+cp -r instagram-agent-skill/skills/ig-* instagram-agent-skill/skills/watch ~/.claude/skills/
 ```
 
 Or as a plugin:
@@ -69,6 +69,7 @@ out loud.
 | `/ig-dm` | The keyword delivery, the first message, the collab pitch, and the two follow-ups. Two. |
 | `/ig-repurpose` | One video, podcast or newsletter into a week of reels and carousels that each stand alone. |
 | `/ig-audit` | Post-mortem on what you already posted. Ranks by outlier multiple and sends per reach, not views. |
+| `/watch` | Bundled from [claude-video](https://github.com/bradautomates/claude-video). A video URL or file into timestamped frames and a transcript, so `/ig-repurpose`, `/ig-viral`, `/ig-reel` and `/ig-audit` can work from the video itself. Needs `ffmpeg` and `yt-dlp`; Claude Code only. |
 
 ## The five tools that actually run
 
@@ -323,6 +324,8 @@ skills/ig-human/humanize.py        the three cleaning passes
 skills/ig-human/detect.py          the five-check panel
 skills/ig-viral/swipe.py           outlier ranking and formula classification
 skills/ig-profile/rubric.json      the 100-point profile score
+skills/watch/                      /watch, vendored from bradautomates/claude-video v0.3.2
+                                   (MIT, its own LICENSE inside)
 templates/voice.md                 your voice profile. Fill this in first.
 ```
 
@@ -332,6 +335,10 @@ Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai).
 
 Sibling repo, same idea for a different platform:
 [linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill).
+
+`skills/watch` is the `/watch` skill by Bradley Bonanno, from
+[bradautomates/claude-video](https://github.com/bradautomates/claude-video)
+(commit `03ceb42`), copied unchanged under its MIT license.
 
 ## License
 

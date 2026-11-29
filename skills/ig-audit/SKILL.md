@@ -27,6 +27,11 @@ Ask for whichever the user has:
 Also read `~/.claude/instagram/log.md` if it exists, since it records which
 hook formula each post used.
 
+If the log is missing and `/watch` is installed (`skills/watch`), run it on the
+top five and bottom five reels (links or files) and ask for the first 3 seconds,
+the on-screen text, the length and the ask. That gives you the hook formula and
+format for each without the user rewatching them.
+
 ## What to actually measure
 
 Raw views is the least useful number on the page, because it is mostly a

@@ -102,6 +102,15 @@ python3 -m yt_dlp --skip-download --write-auto-subs --sub-langs "en.*" \
 Take every caption word with a timestamp under 3.0 seconds. That is the hook,
 as said, not as written.
 
+**To read a reel's structure, not just its first line:** if `/watch` is
+installed (`skills/watch`), run it on one public reel or short the user has
+already picked, with a focused question: "what happens in the first 3 seconds,
+when does the frame change, what text is on screen, how long is it, what is the
+ask at the end". That fills the `hook`, `on-screen`, `length` and `cta` columns
+from evidence. One video at a time, on the user's request, never in a loop: the
+reading-not-scraping rules above still apply, and `/watch` never logs in for
+them.
+
 ## Step 3: rank it
 
 Fill a tab-separated file with a header row and run the script:
