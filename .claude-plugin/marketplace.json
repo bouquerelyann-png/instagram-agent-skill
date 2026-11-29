@@ -13,13 +13,6 @@
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill"
-    },
-    {
-      "name": "claude-obsidian",
-      "description": "Second cerveau Obsidian (fork vendu de AgriciDaniel/claude-obsidian v3.0.1, MIT) : 15 skills et 3 agents pour transformer des sources en wiki Markdown lié et sourcé.",
-      "source": "./plugins/claude-obsidian",
-      "category": "productivity",
-      "homepage": "https://github.com/AgriciDaniel/claude-obsidian"
     }
   ]
 }
